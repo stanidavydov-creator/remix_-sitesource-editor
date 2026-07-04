@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SiteSource Editor",
+  "description": "Quickly import website files and folders to view, edit, and update your existing web projects with ease.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

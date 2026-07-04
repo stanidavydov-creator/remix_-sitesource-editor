@@ -1,0 +1,13 @@
+# Allow all search engines and AI web crawlers to index the site
+User-agent: *
+Allow: /
+
+# Specifically invite Google's AI crawler (Gemini)
+User-agent: Google-Extended
+Allow: /
+
+# Specifically invite OpenAI's crawler (GPTBot)
+User-agent: GPTBot
+Allow: /
+
+Sitemap: https://vocal-studio.website/sitemap.xml
